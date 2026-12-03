@@ -85,7 +85,7 @@ VedTech Services provides end-to-end IT solutions with:
   - Founder: Chandan Kumar Yajee
     - LinkedIn: www.linkedin.com/in/chandan-yajee (clickable)
     - Founder image: Gemini_Generated_Image_dc8im8dc8im8dc8i.png
-  - Co-founder & CEO: Arpit Singh Parihar
+  - Founder & CEO: Arpit Singh Parihar
     - LinkedIn: https://www.linkedin.com/in/arpit-singh-parihar-67696b330 (clickable)
   - IT Manager: Ashita Sarathe
     - LinkedIn: https://www.linkedin.com/in/aasita-sarathe-b53382384 (clickable)
@@ -683,7 +683,7 @@ Mobile navigation: hamburger menu with smooth slide-in drawer, all nav links acc
 - Founder: Chandan Kumar Yajee
   - LinkedIn Profile: www.linkedin.com/in/chandan-yajee (clickable)
   - Founder Image: Gemini_Generated_Image_dc8im8dc8im8dc8i.png
-- Co-founder & CEO: Arpit Singh Parihar
+-   Founder & CEO: Arpit Singh Parihar
   - LinkedIn Profile: https://www.linkedin.com/in/arpit-singh-parihar-67696b330 (clickable)
 - IT Manager: Ashita Sarathe
   - LinkedIn Profile: https://www.linkedin.com/in/aasita-sarathe-b53382384 (clickable)

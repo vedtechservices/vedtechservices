@@ -277,7 +277,7 @@ const About: React.FC = () => {
                   <div className="p-6 md:p-8 space-y-4">
                     <div>
                       <h3 className="text-xl font-bold text-slate-900">Arpit Singh Parihar</h3>
-                      <p className="text-primary font-semibold">Co-founder & CEO</p>
+                      <p className="text-primary font-semibold">Founder & CEO</p>
                       <a href="mailto:ceo@vedtechservices.in" className="text-sm text-slate-500 hover:text-primary transition-colors">ceo@vedtechservices.in</a>
                     </div>
                     <p className="text-slate-600 text-sm leading-relaxed">
@@ -285,33 +285,6 @@ const About: React.FC = () => {
                     </p>
                     <a 
                       href="https://www.linkedin.com/in/arpit-singh-parihar-67696b330" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 text-blue-600 hover:text-blue-700 font-semibold text-sm"
-                    >
-                      <svg className="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                      </svg>
-                      LinkedIn Profile
-                    </a>
-                  </div>
-                </div>
-                {/* IT Manager */}
-                <div className="bg-slate-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
-                  <div className="aspect-square from-purple-100 to-purple-200 flex items-center justify-center bg-inherit bg-cover bg-center bg-no-repeat bg-[url(https://miaoda-edit-image.s3cdn.medo.dev/99gjdx4fbuv5/IMG-9dv12n1pp1c0.jpg)]">
-
-                  </div>
-                  <div className="p-6 md:p-8 space-y-4">
-                    <div>
-                      <h3 className="text-xl font-bold text-slate-900">Aasita Sarathe</h3>
-                      <p className="text-primary font-semibold">IT Manager</p>
-                      <a href="mailto:it.manager@vedtechservices.in" className="text-sm text-slate-500 hover:text-primary transition-colors">it.manager@vedtechservices.in</a>
-                    </div>
-                    <p className="text-slate-600 text-sm leading-relaxed">
-                      Leading technical operations and ensuring seamless IT infrastructure management for our clients.
-                    </p>
-                    <a 
-                      href="https://www.linkedin.com/in/aasita-sarathe-b53382384" 
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 text-blue-600 hover:text-blue-700 font-semibold text-sm"
@@ -340,6 +313,34 @@ const About: React.FC = () => {
                     </p>
                     <a 
                       href="https://www.linkedin.com/in/muskan-dubey-b990b3330" 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 text-blue-600 hover:text-blue-700 font-semibold text-sm"
+                    >
+                      <svg className="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                      </svg>
+                      LinkedIn Profile
+                    </a>
+                  </div>
+                </div>
+                
+                {/* UI/UX Designer */}
+                <div className="bg-slate-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                  <div className="aspect-square from-purple-100 to-purple-200 flex items-center justify-center bg-inherit bg-cover bg-center bg-no-repeat bg-[url(https://miaoda-edit-image.s3cdn.medo.dev/99gjdx4fbuv5/IMG-9dv12n1pp1c0.jpg)]">
+
+                  </div>
+                  <div className="p-6 md:p-8 space-y-4">
+                    <div>
+                      <h3 className="text-xl font-bold text-slate-900">Aasita Sarathe</h3>
+                      <p className="text-primary font-semibold">UI/UX Designer</p>
+                      <a href="mailto:it.manager@vedtechservices.in" className="text-sm text-slate-500 hover:text-primary transition-colors">it.manager@vedtechservices.in</a>
+                    </div>
+                    <p className="text-slate-600 text-sm leading-relaxed">
+                      Leading technical operations and ensuring seamless IT infrastructure management for our clients.
+                    </p>
+                    <a 
+                      href="https://www.linkedin.com/in/aasita-sarathe-b53382384" 
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 text-blue-600 hover:text-blue-700 font-semibold text-sm"

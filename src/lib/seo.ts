@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { blogPosts } from '@/data/blog';
+import portfolioProjects from '@/data/portfolio';
 
 export const SITE_URL = 'https://vedtechservices.in';
 
@@ -105,7 +106,7 @@ const seoPages: Record<string, SeoPage> = {
         title: 'VedTech Services Blog — IT Tips, Guides & Technology Insights',
         description: 'Read expert articles on IT services, web development, cybersecurity, and business technology. Get practical tips and insights from VedTech Services professionals.',
     },
-    '/demo': {
+    '/portfolio': {
         title: 'Live Project Portfolio — VedTech Services | 17 Projects',
         description: 'Explore 17 live projects built by VedTech Services — from e-commerce platforms and school management systems to hospital software and food delivery apps.',
     },
@@ -147,6 +148,13 @@ const blogPostForPath = (pathname: string) => {
     return match ? blogPosts.find((post) => post.id === Number(match[1])) : undefined;
 };
 
+const portfolioProjectForPath = (pathname: string) => {
+    const match = pathname.match(/^\/portfolio\/([^/]+)$/);
+    return match
+        ? portfolioProjects.find((project) => project.slug === match[1])
+        : undefined;
+};
+
 export function getSeoMetadata(pathname: string): Metadata {
     const path = normalizePath(pathname);
 
@@ -158,9 +166,16 @@ export function getSeoMetadata(pathname: string): Metadata {
     }
 
     const post = blogPostForPath(path);
+    const portfolioProject = portfolioProjectForPath(path);
+
     const page = post
         ? { title: `${post.title} - VedTech Blog`, description: post.excerpt }
-        : seoPages[path];
+        : portfolioProject
+            ? {
+                title: `${portfolioProject.name} | VedTech Services Portfolio`,
+                description: portfolioProject.description,
+            }
+            : seoPages[path];
 
     if (!page) {
         return {
@@ -196,9 +211,16 @@ export function getSeoMetadata(pathname: string): Metadata {
 export function getJsonLd(pathname: string) {
     const path = normalizePath(pathname);
     const post = blogPostForPath(path);
+    const portfolioProject = portfolioProjectForPath(path);
+
     const page = post
         ? { title: `${post.title} - VedTech Blog`, description: post.excerpt }
-        : seoPages[path];
+        : portfolioProject
+            ? {
+                title: `${portfolioProject.name} | VedTech Services Portfolio`,
+                description: portfolioProject.description,
+            }
+            : seoPages[path];
 
     if (!page || privatePath(path)) return [];
 
@@ -288,7 +310,9 @@ export function getJsonLd(pathname: string) {
             const isFinalSegment = currentPath === path;
             const label = isFinalSegment && post
                 ? post.title
-                : seoPages[currentPath]?.title ?? segment.replace(/-/g, ' ');
+                : isFinalSegment && portfolioProject
+                    ? portfolioProject.name
+                    : seoPages[currentPath]?.title ?? segment.replace(/-/g, ' ');
             crumbs.push({ name: label, item: new URL(currentPath, SITE_URL).toString() });
         }
 

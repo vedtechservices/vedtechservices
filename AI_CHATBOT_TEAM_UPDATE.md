@@ -31,7 +31,7 @@ The chatbot is pre-trained with VedTech Services information:
 
 Company overview and services
 Contact information (phone, email, location)
-Team members (Founder, Co-founder, IT Manager, HR Manager)
+Team members (Founder & MD, Founder & CEO, IT Manager, HR Manager)
 Service offerings
 Support channels
 Professional, customer-focused tone
@@ -92,16 +92,16 @@ Streaming: Real-time SSE parsing
 Error Recovery: Automatic fallback
 👥 Leadership Team Updates
 Team Structure
-1. Founder & CEO
+1. Founder & MD
 Name: Chandan Kumar Yajee
-Role: Founder & CEO
+Role: Founder & MD
 LinkedIn: https://www.linkedin.com/in/chandan-yajee
 Photo: Professional image with VedTech logo
 Bio: Visionary leader who founded VedTech Services in 2020
 Achievements: Grew company to 500+ clients
-2. Co-founder & CEO
+2. Founder & CEO
 Name: Arpit Singh Parihar
-Role: Co-founder & CEO
+Role: Founder & CEO
 LinkedIn: https://www.linkedin.com/in/arpit-singh-parihar-67696b330
 Display: Avatar with gradient background (blue)
 Bio: Strategic leader driving business growth and operational excellence
@@ -230,8 +230,8 @@ Phone: +91 7858971869,
 Email: info@vedtechservices.in 
 Professional Network
 LinkedIn: Connect with team members
-Chandan Kumar Yajee (Founder)
-Arpit Singh Parihar (Co-founder)
+Chandan Kumar Yajee (Founder & MD)
+Arpit Singh Parihar (Founder & CEO)
 Aasita Sarathe (IT Manager)
 Muskan Dubey (HR Manager)
 🎉 Summary

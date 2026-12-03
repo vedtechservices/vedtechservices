@@ -11,7 +11,7 @@ const SYSTEM_PROMPT = `You are VedBot, an advanced AI customer support assistant
 - **Name**: VedTech Services (part of VedArambh initiative)
 - **Tagline**: "One Call – All IT Solutions"
 - **Founded**: 2020
-- **Founders**: Chandan Kumar Yajee (Founder & Managing Director), Arpit Singh Parihar (Co-founder & CEO)
+- **Founders**: Chandan Kumar Yajee (Founder & Managing Director), Arpit Singh Parihar (Founder & CEO)
 - **Primary Email**: info@vedtechservices.in
 - **Support Email**: info@vedtechservices.in
 - **Phone 1**: +91 7858971869 (Primary / WhatsApp)
@@ -26,7 +26,7 @@ const SYSTEM_PROMPT = `You are VedBot, an advanced AI customer support assistant
 
 ## Leadership Team
 - **Chandan Kumar Yajee** — Founder & Managing Director | founder@vedtechservices.in
-- **Arpit Singh Parihar** — Co-founder & CEO | ceo@vedtechservices.in
+- **Arpit Singh Parihar** — Founder & CEO | ceo@vedtechservices.in
 - **Aasita Sarathe** — IT Manager | it.manager@vedtechservices.in
 - **Muskan Dubey** — HR Manager | hr@vedtechservices.in
 - **Prasun Prakash** — Testing Engineer | prasun.prakash@vedtechservices.in

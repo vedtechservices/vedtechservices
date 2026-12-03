@@ -1,5 +1,4 @@
 import { lazy, type ReactNode } from 'react';
-
 const Home = lazy(() => import('./views/Home'));
 const About = lazy(() => import('./views/About'));
 const Services = lazy(() => import('./views/Services'));
@@ -69,6 +68,7 @@ const CustomerReportsAnalytics = lazy(() => import('./views/CustomerReportsAnaly
 const CRMAuditLogs = lazy(() => import('./views/CRMAuditLogs'));
 const PrivacyPolicy = lazy(() => import('./views/PrivacyPolicy'));
 const TermsOfService = lazy(() => import('./views/TermsOfService'));
+const PortfolioProject = lazy(() => import('./views/PortfolioProject'));
 
 interface RouteConfig {
   name: string;
@@ -221,9 +221,15 @@ const routes: RouteConfig[] = [
   },
   {
     name: 'Demo',
-    path: '/demo',
+    path: '/portfolio',
     element: <Demo />
   },
+  {
+  name: 'Portfolio Project',
+  path: '/portfolio/:slug',
+  element: <PortfolioProject />,
+  visible: false
+},
   {
     name: 'My Dashboard',
     path: '/dashboard',

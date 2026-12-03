@@ -22,11 +22,11 @@ Fallback: Contact info if AI fails
 👥 Team Members
 Leadership Team (4 Members)
 1. Chandan Kumar Yajee
-Role: Founder & CEO
+Role: Founder & MD
 LinkedIn: Profile
 Location: About page (featured section)
 2. Arpit Singh Parihar
-Role: Co-founder & CEO
+Role: Founder & CEO
 LinkedIn: Profile
 Location: About page (team grid)
 3. Aasita Sarathe

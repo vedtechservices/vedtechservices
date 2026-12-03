@@ -119,7 +119,7 @@ const Home: React.FC = () => {
       />
       <div className="flex flex-col w-full overflow-hidden">
       {/* Hero Section with Enhanced Animations */}
-      <section className="relative py-20 md:py-32 md:py-32 overflow-hidden bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900">
+      <section className="relative py-20 md:py-32 overflow-hidden bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900">
         {/* Animated Background Grid */}
         <div className="absolute inset-0 bg-grid-white/[0.05] bg-[size:60px_60px] animate-pulse" />
         
